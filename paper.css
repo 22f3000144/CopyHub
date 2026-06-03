@@ -1,0 +1,157 @@
+/* ════════════════════════════════════════════
+   paper.css  –  MyCopy Paper Styles (original + extended)
+   ════════════════════════════════════════════ */
+
+/* ── ORIGINAL STYLES (untouched) ── */
+
+.lined-paper {
+  background-color: #fff;
+  background-image:
+    linear-gradient(#e8e8e8 1px, transparent 1px);
+  background-size: 100% 32px;
+  background-position: 0 31px;
+}
+
+.grid-paper {
+  background-color: #fff;
+  background-image:
+    linear-gradient(#e8e8e8 1px, transparent 1px),
+    linear-gradient(90deg, #e8e8e8 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.plain-paper {
+  background-color: #fff;
+}
+
+.yellow-paper {
+  background-color: #fef9c3;
+  background-image:
+    linear-gradient(#e5d96b 1px, transparent 1px);
+  background-size: 100% 32px;
+  background-position: 0 31px;
+}
+
+.notebook-paper {
+  background-color: #fff;
+  background-image:
+    linear-gradient(90deg, transparent 59px, #f87 1px, transparent 60px),
+    linear-gradient(#e0e0e0 1px, transparent 1px);
+  background-size: 100% 32px;
+  background-position: 0 31px;
+}
+
+.ruled-notebook {
+  background-color: #fff;
+  background-image:
+    linear-gradient(#d0d0f0 2px, transparent 2px),
+    linear-gradient(#e8e8e8 1px, transparent 1px);
+  background-size: 100% 64px, 100% 32px;
+}
+
+.parchment-paper {
+  background-color: #f4e6c8;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.08'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+
+.vintage-paper {
+  background-color: #f0e6c8;
+  border: 3px double #c9a96e;
+}
+
+.composition-paper {
+  background-color: #fff;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 31px, #d0d0f0 31px, #d0d0f0 32px),
+    repeating-linear-gradient(90deg, transparent, transparent 127px, #f87 127px, #f87 128px);
+}
+
+.dotted-paper {
+  background-color: #fff;
+  background-image: radial-gradient(circle, #c0c0c0 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.blueprint-paper {
+  background-color: #1a3a6e;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.15) 1px, transparent 1px),
+    linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+  background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px;
+  color: #e0e8ff !important;
+}
+
+.dark-paper {
+  background-color: #1a1a2e;
+  background-image: linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+  background-size: 100% 32px;
+  background-position: 0 31px;
+  color: #e0e0ff !important;
+}
+
+.engineering-paper {
+  background-color: #f5f0e0;
+  background-image:
+    linear-gradient(#b5a07a 1px, transparent 1px),
+    linear-gradient(90deg, #b5a07a 1px, transparent 1px),
+    linear-gradient(rgba(181,160,122,0.4) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(181,160,122,0.4) 1px, transparent 1px);
+  background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px;
+}
+
+/* ── NEW STYLES ── */
+
+.watercolor-paper {
+  background-color: #fafafa;
+  background-image:
+    radial-gradient(ellipse at 20% 30%, rgba(200,220,255,0.3) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 70%, rgba(255,200,220,0.3) 0%, transparent 50%),
+    radial-gradient(circle, #d8d8d8 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 28px 28px;
+}
+
+.kraft-paper {
+  background-color: #c8a87a;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23n)' opacity='0.12'/%3E%3C/svg%3E"),
+    linear-gradient(rgba(0,0,0,0.08) 1px, transparent 1px);
+  background-size: 100px 100px, 100% 32px;
+}
+
+.music-paper {
+  background-color: #fff;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 7px, #aaa 7px, #aaa 8px),
+    repeating-linear-gradient(0deg, transparent, transparent 39px, #555 39px, #555 41px);
+  background-size: 100% 8px, 100% 41px;
+}
+
+.isometric-paper {
+  background-color: #f5f5ff;
+  background-image:
+    linear-gradient(30deg, #b0c4de 12%, transparent 12.5%, transparent 87%, #b0c4de 87.5%),
+    linear-gradient(150deg, #b0c4de 12%, transparent 12.5%, transparent 87%, #b0c4de 87.5%),
+    linear-gradient(30deg, #b0c4de 12%, transparent 12.5%, transparent 87%, #b0c4de 87.5%),
+    linear-gradient(150deg, #b0c4de 12%, transparent 12.5%, transparent 87%, #b0c4de 87.5%),
+    linear-gradient(60deg, #ccd6e0 25%, transparent 25.5%, transparent 75%, #ccd6e0 75%),
+    linear-gradient(60deg, #ccd6e0 25%, transparent 25.5%, transparent 75%, #ccd6e0 75%);
+  background-size: 40px 70px;
+  background-position: 0 0, 0 0, 20px 35px, 20px 35px, 0 0, 20px 35px;
+}
+
+/* ── THUMBNAIL PREVIEWS in sidebar ── */
+
+.thumb-preview { width: 100%; height: 36px; border-radius: 3px; }
+
+.lined-preview    { background: #fff linear-gradient(#e8e8e8 1px,transparent 1px); background-size: 100% 8px; }
+.grid-preview     { background: #fff; background-image: linear-gradient(#e8e8e8 1px,transparent 1px),linear-gradient(90deg,#e8e8e8 1px,transparent 1px); background-size: 8px 8px; }
+.dotted-preview   { background: #fff; background-image: radial-gradient(circle,#bbb 1px,transparent 1px); background-size: 6px 6px; }
+.plain-preview    { background: #fff; }
+.yellow-preview   { background: #fef9c3 linear-gradient(#e5d96b 1px,transparent 1px); background-size: 100% 8px; }
+.dark-preview     { background: #1a1a2e linear-gradient(rgba(255,255,255,0.07) 1px,transparent 1px); background-size: 100% 8px; }
+.blueprint-preview{ background: #1a3a6e; background-image: linear-gradient(rgba(255,255,255,0.2) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.2) 1px,transparent 1px); background-size: 10px 10px; }
+.parchment-preview{ background: #f4e6c8; }
